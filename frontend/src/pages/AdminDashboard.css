@@ -1,0 +1,261 @@
+
+.adminDashboardPage {
+  width: min(1200px, 92%);
+  min-height: 70vh;
+  margin: 35px auto 70px;
+}
+
+.adminDashboardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.adminRefreshButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 9px;
+  background: var(--card, #fff);
+  color: inherit;
+  cursor: pointer;
+}
+
+.adminRefreshButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.adminDashboardHeading {
+  margin: 42px 0 30px;
+}
+
+.adminDashboardHeading small {
+  color: #7c3aed;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.adminDashboardHeading h1 {
+  margin: 10px 0;
+  font-size: 36px;
+}
+
+.adminDashboardHeading p {
+  color: var(--text-secondary, #64748b);
+}
+
+.adminStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.adminStatCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 15px;
+  background: var(--card, #fff);
+}
+
+.adminStatIcon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+}
+
+.adminStatPurple {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.adminStatBlue {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.adminStatOrange {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.adminStatGreen {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.adminStatCard p {
+  margin: 0 0 7px;
+  color: var(--text-secondary, #64748b);
+  font-size: 13px;
+}
+
+.adminStatCard h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.adminQuickActions,
+.adminRecentOrders {
+  margin-top: 38px;
+}
+
+.adminQuickActions h2,
+.adminRecentOrders h2 {
+  margin-bottom: 18px;
+}
+
+.adminActionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.adminActionCard {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 23px;
+  text-align: left;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 14px;
+  background: var(--card, #fff);
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.adminActionCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.adminActionCard > svg {
+  color: #7c3aed;
+  flex-shrink: 0;
+}
+
+.adminActionCard span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.adminActionCard small {
+  color: var(--text-secondary, #64748b);
+}
+
+.adminTableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 13px;
+}
+
+.adminTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+  background: var(--card, #fff);
+}
+
+.adminTable th,
+.adminTable td {
+  padding: 15px 17px;
+  text-align: left;
+  border-bottom: 1px solid var(--border, #e5e7eb);
+}
+
+.adminTable th {
+  font-size: 13px;
+  color: var(--text-secondary, #64748b);
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.adminTable td {
+  font-size: 14px;
+}
+
+.adminTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.adminStatus {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #ede9fe;
+  color: #6d28d9;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.adminStatusShipped {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.adminStatusDelivered {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.adminStatusCancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.adminEmptyState {
+  padding: 25px;
+  text-align: center;
+  border: 1px dashed var(--border, #cbd5e1);
+  border-radius: 12px;
+  color: var(--text-secondary, #64748b);
+}
+
+.dark .adminStatCard,
+.dark .adminActionCard,
+.dark .adminRefreshButton,
+.dark .adminTable {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark .adminTable th {
+  background: #0f172a;
+}
+
+.dark .adminTable th,
+.dark .adminTable td {
+  border-color: #334155;
+}
+
+@media (max-width: 900px) {
+  .adminStatsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .adminDashboardHeading h1 {
+    font-size: 29px;
+  }
+
+  .adminStatsGrid,
+  .adminActionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .adminStatCard {
+    padding: 18px;
+  }
+}

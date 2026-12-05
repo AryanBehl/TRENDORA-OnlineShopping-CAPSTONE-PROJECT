@@ -1,0 +1,379 @@
+
+.adminOrdersPage {
+  min-height: 100vh;
+  padding: 35px;
+  background: var(--background, #f8fafc);
+  color: var(--text, #172033);
+}
+
+.adminOrdersHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.adminOrdersHeader h1 {
+  margin: 18px 0 6px;
+  font-size: 30px;
+}
+
+.adminOrdersHeader p {
+  margin: 0;
+  color: #64748b;
+}
+
+.adminOrdersBack,
+.adminOrdersRefresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.adminOrdersBack {
+  background: #e9eafc;
+  color: #5148c9;
+}
+
+.adminOrdersRefresh {
+  background: #5b55d9;
+  color: white;
+}
+
+.adminOrdersRefresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.adminOrderStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.adminOrderStat {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 85px;
+  padding: 18px;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 3px 15px #0000000b;
+}
+
+.adminOrderStat strong,
+.adminOrderStat span {
+  display: block;
+}
+
+.adminOrderStat strong {
+  font-size: 23px;
+}
+
+.adminOrderStat span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.adminOrdersToolbar {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.adminOrdersSearch {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: white;
+}
+
+.adminOrdersSearch input {
+  width: 100%;
+  padding: 13px 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #172033;
+}
+
+.adminOrdersToolbar select {
+  min-width: 155px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: white;
+  color: #172033;
+}
+
+.adminOrdersTableWrapper {
+  overflow-x: auto;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 3px 15px #0000000b;
+}
+
+.adminOrdersTable {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.adminOrdersTable th,
+.adminOrdersTable td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.adminOrdersTable th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.adminOrdersTable td small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+}
+
+.adminOrderId {
+  font-weight: 700;
+  color: #5148c9;
+}
+
+.adminOrderStatus {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.statusProcessing {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.statusShipped {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.statusDelivered {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.statusCancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.adminOrderViewButton {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 0;
+  border-radius: 8px;
+  background: #e9eafc;
+  color: #5148c9;
+  cursor: pointer;
+}
+
+.adminOrdersEmpty,
+.adminOrdersMessage {
+  padding: 55px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.adminOrdersEmpty h3 {
+  color: #172033;
+}
+
+.adminOrderModalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: #0009;
+  overflow-y: auto;
+}
+
+.adminOrderModal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: white;
+  color: #172033;
+}
+
+.adminOrderModalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.adminOrderModalHeader small {
+  color: #64748b;
+}
+
+.adminOrderModalHeader h2 {
+  margin: 7px 0 0;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.adminOrderClose {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+
+.adminOrderDetailGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.adminOrderDetailGrid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.adminOrderDetailGrid span,
+.adminOrderDetailGrid small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.adminOrderDetailGrid strong {
+  overflow-wrap: anywhere;
+}
+
+.adminOrderAddress,
+.adminOrderItems {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.adminOrderAddress h3,
+.adminOrderItems h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.adminOrderAddress p {
+  margin: 5px 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.adminOrderItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.adminOrderItem small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+}
+
+.adminOrderStatusEditor {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.adminOrderStatusEditor label {
+  font-weight: 700;
+}
+
+.adminOrderStatusEditor select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dbe1ea;
+  border-radius: 9px;
+  background: white;
+  color: #172033;
+}
+
+.adminOrderStatusEditor small {
+  color: #64748b;
+}
+
+@media (max-width: 750px) {
+  .adminOrdersPage {
+    padding: 20px 13px;
+  }
+
+  .adminOrdersHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .adminOrdersHeader h1 {
+    font-size: 25px;
+  }
+
+  .adminOrderStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .adminOrdersToolbar {
+    flex-direction: column;
+  }
+
+  .adminOrdersToolbar select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .adminOrderDetailGrid {
+    grid-template-columns: 1fr;
+  }
+}
